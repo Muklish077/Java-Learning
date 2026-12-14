@@ -4,4 +4,4 @@ tempCodeRunnerFile.java
 .env
 out/
 build/
-target/
+target/*.class
