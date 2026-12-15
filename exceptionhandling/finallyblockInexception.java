@@ -14,7 +14,7 @@ public class finallyblockInexception {
             System.out.println("Exception handle ");
         }finally{
             System.out.println("i will run always ");
-            //finally block use one time only and it run always.
+            //finally block use one time only and it run always but it System.exit() use then it not run.
         }
 
         System.out.println("bye world");
