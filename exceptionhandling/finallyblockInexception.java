@@ -14,7 +14,7 @@ public class finallyblockInexception {
             System.out.println("Exception handle ");
         }finally{
             System.out.println("i will run always ");
-            //finally block use one time only and it run always but it System.exit() use then it not run.
+//finally block use one time only and it run always but if System.exit()  use , exception occure in finally block and death of thread then it not run.
         }
 
         System.out.println("bye world");
