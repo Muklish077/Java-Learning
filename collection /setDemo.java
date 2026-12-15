@@ -3,7 +3,7 @@ import java.util.Set;
 import java.util.LinkedHashSet;
 import java.util.TreeSet;
 
-public class setDemo {
+public class setDemo{
     public static void main (String args []){
 
       //  Set <Integer> set = new HashSet<>();
